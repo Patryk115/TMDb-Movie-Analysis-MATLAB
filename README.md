@@ -54,6 +54,10 @@ Identified 6 distinct film clusters using multiple machine learning techniques:
 
 ## Installation & Usage
 
+### Required Software
+* **MATLAB** (Recommended R2022b or newer).
+* **Statistics and Machine Learning Toolbox** (Essential for ANOVA, Clustering, and Regression).
+
 1.  Clone this repository to your local machine.
 2.  Ensure you have **MATLAB** installed with the *Statistics and Machine Learning Toolbox*.
 3.  Open MATLAB and set the project folder as your current working directory.
