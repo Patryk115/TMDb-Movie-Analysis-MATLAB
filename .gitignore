@@ -1,0 +1,9 @@
+*.asv
+*.m~
+*.mat
+*.mexw64
+*.slxc
+matlab.crash*
+.DS_Store
+Thumbs.db
+Desktop.ini
